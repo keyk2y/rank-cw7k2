@@ -281,7 +281,7 @@ function render(){
       <div><h1>${esc(st.name)}</h1>${st.url ? `<a href="${esc(st.url)}" target="_blank" rel="noopener">플레이스 보기<svg class="ico" style="width:14px;height:14px" aria-hidden="true"><use href="#i-ext"/></svg></a>` : ''}</div>
     </div>
     <p class="asof">${asof ? `<b>${esc(dayName(asof))}</b> 기준 · ` : ''}어제보다 오른 키워드 <b style="color:var(--up)">${ups}개</b>, 내린 키워드 <b style="color:var(--dn)">${dns}개</b></p>
-    <p class="upd"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><b>매일 3시쯤 자동 업데이트 됩니다</b></span></p>
+    <p class="upd"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span><b>매일 오후 3시쯤 자동 업데이트 됩니다</b></span></p>
 
     <ul class="glance" aria-label="오늘 키워드별 순위">${order.map(x => `<li><button class="tile${x.v != null && x.v <= 300 && x.d > 0 ? ' up' : x.v != null && x.v <= 300 && x.d < 0 ? ' dn' : ''}" type="button" data-go="${x.i}" aria-label="${esc(x.k.keyword)} ${esc(label(x.v))}, 아래에서 자세히 보기">
       <b>${esc(x.k.keyword)}</b>
