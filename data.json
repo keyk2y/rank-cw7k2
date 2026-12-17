@@ -1,6 +1,6 @@
 {
   "title": "천우목장 · 영등포꽃삼 순위 보고",
-  "updatedAt": "2026-12-17T05:56:24.850Z",
+  "updatedAt": "2026-12-17T06:57:16.294Z",
   "stores": [
     {
       "name": "천우목장 영등포1호점",
@@ -24,8 +24,8 @@
           "days": [
             {
               "date": "12-17",
-              "raw": "미수집",
-              "rank": null,
+              "raw": "1위",
+              "rank": 1,
               "over": false
             },
             {
@@ -125,7 +125,7 @@
           "total": 500,
           "pc": 100,
           "mo": 400,
-          "count": 363,
+          "count": 0,
           "days": [
             {
               "date": "12-17",
@@ -982,12 +982,12 @@
           "total": 2760,
           "pc": 170,
           "mo": 2590,
-          "count": 356,
+          "count": 357,
           "days": [
             {
               "date": "12-17",
-              "raw": "미수집",
-              "rank": null,
+              "raw": "1위",
+              "rank": 1,
               "over": false
             },
             {
